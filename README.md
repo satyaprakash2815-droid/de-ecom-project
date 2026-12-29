@@ -3,7 +3,7 @@
 # Zentrova Commerce: E-commerce Lakehouse (Databricks + Unity Catalog Volumes)
 
 ## Business problem
-Zentrova sells online. Customer, product and order files (CSV) and payment files (JSON) arrive daily.
+PeopleMart sells online. Customer, product and order files (CSV) and payment files (JSON) arrive daily.
 The business needs trusted daily revenue, product performance and a customer 360 view.
 
 ## Architecture
@@ -12,7 +12,8 @@ The business needs trusted daily revenue, product performance and a customer 360
                  -> Silver  (DQ, quarantine, dedup, SCD1/SCD2 MERGE)
                  -> Gold    (star schema + aggregates)
                  -> DQ checks -> Databricks SQL / dashboards
-    Orchestration: Databricks Workflows. Governance: Unity Catalog.
+    Orchestration: Databricks Workflows. 
+    Governance: Unity Catalog.
 
 ## Data model (gold)
 - fact_sales: one row per order (one product per order in this project)
