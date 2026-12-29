@@ -1,6 +1,6 @@
 # de-ecom-project
 
-# Zentrova Commerce: E-commerce Lakehouse (Databricks + Unity Catalog Volumes)
+# PeopleMart Commerce: E-commerce Lakehouse (Databricks + Unity Catalog Volumes)
 
 ## Business problem
 PeopleMart sells online. Customer, product and order files (CSV) and payment files (JSON) arrive daily.
